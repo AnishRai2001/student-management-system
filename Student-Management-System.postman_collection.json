@@ -1,0 +1,1 @@
+{"info":{"name":"Student Management System","schema":"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},"item":[{"name":"Admin Login","request":{"method":"POST","header":[],"url":{"raw":"{{baseUrl}}/api/auth/admin/login"}}},{"name":"Student Login","request":{"method":"POST","url":{"raw":"{{baseUrl}}/api/auth/student/login"}}}]}
